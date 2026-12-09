@@ -13,6 +13,7 @@
 	
 	%let keeplist_demogr_comma = %sysfunc(tranwrd(%sysfunc(compbl(&keeplist_demogr.)),%str(),%str(,)));
 	
+	
 	/*temp táblák workbe*/
 
 
